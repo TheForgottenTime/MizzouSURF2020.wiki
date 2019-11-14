@@ -38,7 +38,7 @@ sudo apt install gstreamer1.0-plugins-bad gstreamer1.0-libav -y
 ```
 It's recommended to restart to ensure the above changes take effect.
 
-Now download the QGroundControl Image at [QGroundControl.AppImage](https://s3-us-west-2.amazonaws.com)
+Now download the QGroundControl Image at [QGroundControl.AppImage](https://s3-us-west-2.amazonaws.com/qgroundcontrol/latest/QGroundControl.AppImage)
 
 Now give the image executable permissions
 ```
