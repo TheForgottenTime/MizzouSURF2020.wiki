@@ -20,14 +20,29 @@ And reload the path to make the changes permanent [1].
 
 SITL is now installed. To simulate properly, ensure QGroundControl is installed next.
 
-### ToDo
-Instructions for running
+## Running SITL
+First ensure that QGroundControl is running.
+To run ArduSub SITL, first enter the ArduSub directory:
+```
+cd ardupilot/ArduSub
+```
+If running the simulation for the first time:
+```
+sim_vehicle.py -w
+```
+The above ensures that the simulation is compiled correctly. Once the default parameters are loaded, use Ctrl-C to exit [1].
+
+Now run the simulation with the following command to start with a position in the water [2]:
+```
+sim_vehicle.py -L RATBeach --out=udp:0.0.0.0:14550 --map --console
+```
+Once the simulation is running, QGroundControl should detect the simulation and connect automatically.  The map can be navigated by the submarine and using a controller.  See Gazebo setup next.
 
 References: 
-1. http://ardupilot.org/dev/docs/building-setup-linux.html#building-setup-linux
-2. http://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html
-3. http://ardupilot.org/dev/docs/setting-up-sitl-on-linux.html#setting-up-sitl-on-linux
-4. https://www.ardusub.com/developers/sitl.html
+1. http://ardupilot.org/dev/docs/setting-up-sitl-on-linux.html#setting-up-sitl-on-linux
+2. https://www.ardusub.com/developers/sitl.html
+3. http://ardupilot.org/dev/docs/building-setup-linux.html#building-setup-linux
+4. http://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html
 
 # QGroundControl
 It is recommended to disable the serial modem manager on Ubuntu before using QGroundControl as it can interfere with the serial communication. To do this:
