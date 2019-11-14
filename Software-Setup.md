@@ -1,5 +1,14 @@
 # Software in the Loop Simulator (SITL) 
-### ToDo
+
+## Setup on Ubuntu
+Ensure software is up to date and git is installed.
+
+##ToDo
+`git clone https://github.com/ArduPilot/ardupilot
+cd ardupilot
+git submodule update --init --recursive`
+
+[4]
 
 References: 
 1. https://www.ardusub.com/developers/sitl.html
