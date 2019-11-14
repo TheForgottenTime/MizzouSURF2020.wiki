@@ -30,7 +30,24 @@ References:
 4. https://www.ardusub.com/developers/sitl.html
 
 # QGroundControl
-### ToDo
+It is recommended to disable the serial modem manager on Ubuntu before using QGroundControl as it can interfere with the serial communication. To do this:
+```
+sudo usermod -a -G dialout $USER
+sudo apt-get remove modemmanager -y
+sudo apt install gstreamer1.0-plugins-bad gstreamer1.0-libav -y
+```
+It's recommended to restart to ensure the above changes take effect.
+
+Now download the QGroundControl Image at [QGroundControl.AppImage](https://s3-us-west-2.amazonaws.com)
+
+Now give the image executable permissions
+```
+chmod +x ./QGroundControl.AppImage
+```
+And to run the program [1]
+```
+./QGroundControl.AppImage
+```
 
 References:
 1. https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html
